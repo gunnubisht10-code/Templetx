@@ -1,0 +1,13 @@
+Image Metadata (Embedded in EXIF)
+==================
+
+Address: 411 S 31st St
+City: Temple
+State/Province: TX
+Zip Code: 76504
+Country: USA
+Phone Number: (254) 218-1030
+Latitude: 31.09641069
+Longitude: -97.35893976
+
+This metadata has been embedded directly into the EXIF metadata of JPEG images. This allows Google and other search engines to read the geographic information from your images for better local SEO.
